@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grovia | Order History</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <h1>Grovia 🌿</h1>
+
+            <div class="nav-links">
+                <a href="index.html">Dashboard</a>
+                <a href="products.html">Products</a>
+                <a href="management.html">Management</a>
+                <a href="billing.html">Billing</a>
+                <a href="orders.html" class="active">Orders</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <!-- Welcome Section -->
+        <section class="welcome-section">
+            <h2>Order History</h2>
+            <p>View your previous purchases and customer bills.</p>
+        </section>
+
+        <!-- Order History Section -->
+        <section class="orders-section">
+
+            <h2>📦 Your Previous Orders</h2>
+
+        <button id="clearOrdersBtn" type="button" class="btn">
+    Clear Order History
+</button>
+
+            <div id="ordersContainer">
+                
+
+                <div class="empty-orders">
+                    <h3>No Orders Yet!</h3>
+                    <p>Your completed purchases will appear here.</p>
+                    <a href="products.html" class="btn">
+                        Start Shopping
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Grovia. Freshness Delivered 🌿</p>
+    </footer>
+
+    <script src="orders.js"></script>
+
+</body>
+</html>

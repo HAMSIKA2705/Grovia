@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grovia | Billing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Grovia 🌿</h1>
+    <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="products.html">Products</a>
+        <a href="management.html">Management</a>
+        <a href="billing.html" class="active">Billing</a>
+        <a href="orders.html">Orders</a>
+    </nav>
+</header>
+
+<main class="billing-page">
+
+    <section class="welcome">
+        <h2>Customer Billing</h2>
+        <p>Review your shopping cart and generate your bill.</p>
+    </section>
+
+    <section class="billing-container">
+
+        <h2>🛒 Shopping Cart</h2>
+
+        <div id="cartItems">
+            <p>Your cart is empty.</p>
+        </div>
+
+        <div class="bill-summary">
+            <h3>Bill Summary</h3>
+
+            <p>Subtotal: <span id="subtotal">₹0.00</span></p>
+            <p>GST (5%): <span id="gst">₹0.00</span></p>
+
+            <hr>
+
+            <h2>Total: <span id="grandTotal">₹0.00</span></h2>
+
+            <button id="generateBillBtn">
+                Generate Bill
+            </button>
+        </div>
+
+    </section>
+<section id="receiptSection" class="billing-container" style="display: none;">
+    <div id="receiptContent"></div>
+    <button id="printBillBtn" type="button">Print Bill</button>
+</section>
+</main>
+
+<footer>
+    <p>© 2026 Grovia. Freshness Delivered 🌿</p>
+</footer>
+<script src="billing.js"></script>
+</body>
+</html>

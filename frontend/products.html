@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Grovia | Products</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Grovia 🌿</h1>
+
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="products.html" class="active">Products</a>
+            <a href="management.html">Management</a>
+            <a href="billing.html">Billing</a>
+            <a href="orders.html">Orders</a>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- PAGE INTRO -->
+        <section class="welcome">
+            <h2>Explore Our Products 🛒</h2>
+            <p>Discover fresh groceries and everyday essentials.</p>
+        </section>
+
+
+        <!-- SEARCH -->
+        <section class="catalogue">
+
+            <h2>Find Your Groceries</h2>
+
+            <input
+                type="text"
+                id="catalogueSearch"
+                placeholder="Search milk, orange, potato, eggs..."
+            >
+
+            <!-- CATEGORY FILTERS -->
+            <div class="category-buttons">
+
+                <button class="category-btn active" data-category="All">
+                    All
+                </button>
+
+                <button class="category-btn" data-category="Fruits">
+                    Fruits
+                </button>
+
+                <button class="category-btn" data-category="Vegetables">
+                    Vegetables
+                </button>
+
+                <button class="category-btn" data-category="Dairy">
+                    Dairy
+                </button>
+
+                <button class="category-btn" data-category="Bakery">
+                    Bakery
+                </button>
+
+                <button class="category-btn" data-category="Others">
+                    Others
+                </button>
+
+            </div>
+
+            <p id="resultCount"></p>
+
+            <!-- PRODUCT RESULTS -->
+            <div class="product-grid" id="catalogueGrid">
+
+            </div>
+
+            <p id="emptyMessage" style="display:none;">
+                No products found. Try another search!
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>© 2026 Grovia. Freshness in every purchase 🌿</p>
+    </footer>
+
+
+    <script src="products.js"></script>
+
+</body>
+
+</html>

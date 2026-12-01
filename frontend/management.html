@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshMart | Product Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <h1>Grovia 🌿</h1>
+
+        <div class="nav-links">
+            <a href="index.html">Dashboard</a>
+            <a href="products.html">Products</a>
+            <a href="management.html" class="active">Management</a>
+            <a href="billing.html">Billing</a>
+            <a href="orders.html">Orders</a>
+        </div>
+    </nav>
+</header>
+
+<main class="container">
+
+    <section class="welcome-section">
+        <h2>Product Management</h2>
+        <p>Manage your grocery store products and inventory.</p>
+    </section>
+
+    <section class="management-section">
+
+        <h2>➕ Add New Product</h2>
+
+        <form id="productForm">
+
+            <label for="productName">Product Name</label>
+            <input type="text" id="productName"
+                   placeholder="Enter product name" required>
+
+            <label for="productPrice">Product Price (₹)</label>
+            <input type="number" id="productPrice"
+                   placeholder="Enter price"
+                   min="0.01" step="0.01" required>
+
+            <label for="productQuantity">Quantity</label>
+            <input type="number" id="productQuantity"
+                   placeholder="Enter quantity"
+                   min="1" step="1" required>
+
+            <label for="productCategory">Category</label>
+            <select id="productCategory" required>
+                <option value="">Select Category</option>
+                <option value="Fruits">Fruits</option>
+                <option value="Vegetables">Vegetables</option>
+                <option value="Dairy">Dairy</option>
+                <option value="Bakery">Bakery</option>
+                <option value="Others">Others</option>
+            </select>
+
+            <button type="submit" class="btn">
+                Add Product
+            </button>
+
+        </form>
+
+    </section>
+
+    <section class="management-section">
+
+        <h2>📦 Manage Products</h2>
+
+        <input
+            type="text"
+            id="managementSearch"
+            placeholder="Search products..."
+        >
+
+        <div id="managementProductList">
+            <p>Products will appear here.</p>
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Grovia. Freshness Delivered 🌿</p>
+</footer>
+
+<script src="management.js"></script>
+
+</body>
+</html>
