@@ -1,0 +1,12 @@
+
+FROM eclipse-temurin:21-jdk
+
+WORKDIR /app
+
+COPY . .
+
+RUN javac --add-modules jdk.httpserver -cp ".:lib/mysql-connector-j-26.10.0.jar" *.java
+
+EXPOSE 8080
+
+CMD ["java", "--add-modules", "jdk.httpserver", "-cp", ".:lib/mysql-connector-j-26.10.0.jar", "GroviaServer"]
