@@ -5,7 +5,7 @@ document.addEventListener("DOMContentLoaded", function() {
     const productList = document.getElementById("managementProductList");
     const searchInput = document.getElementById("managementSearch");
 
-    const API_URL = "http://localhost:8080/api/products";
+    const API_URL = "https://backend-production-93fe6b1a.up.railway.app/api/products";
 
     let products = [];
 

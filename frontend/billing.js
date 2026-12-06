@@ -8,7 +8,7 @@ let cart = [];
 const CART_KEY = "freshmartCart";
 const ORDERS_KEY = "freshmartOrders";
 
-const API_URL = "http://localhost:8080/api/orders";
+const API_URL = "https://backend-production-93fe6b1a.up.railway.app/api/orders";
 
 const cartItems = document.getElementById("cartItems");
 const subtotalElement = document.getElementById("subtotal");
